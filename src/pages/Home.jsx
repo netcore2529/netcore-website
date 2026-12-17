@@ -25,7 +25,21 @@ function Hero() {
         </div>
       </div>
     </section>
-    <iframe src='https://www.sophos.com/en-us/site-in-a-box?partner_referral_id=001aJ00001AtjhRQAR' frameborder='0'></iframe>
+  );
+}
+
+function SophosEmbed() {
+  return (
+    <section className="section">
+      <div className="wrap">
+        <iframe
+          className="partner-embed"
+          src="https://www.sophos.com/en-us/site-in-a-box?partner_referral_id=001aJ00001AtjhRQAR"
+          title="Sophos cybersecurity solutions"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </section>
   );
 }
 
@@ -34,6 +48,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <SophosEmbed />
       <section className="section">
         <div className="wrap">
           <h2>Everything your workplace runs on</h2>
