@@ -1,5 +1,5 @@
 export const CONTACT = {
-  email: "netcoretechnologies@outlook.com",
+  email: "info@netcoretechnologies.in",
   address:
     "17/495, 2nd Main Rd, Venkatala, Venkatala Village, Janatha Layout, Yelahanka, Bengaluru, Karnataka 560064",
   phone: "+91 8277872529",
