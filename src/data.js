@@ -6,7 +6,6 @@ export const CONTACT = {
   tel: "tel:+918277872529",
   wa: "https://wa.me/918277872529?text=Hello%20NetCore%20Technologies%2C%20I%20would%20like%20to%20enquire%20about%20your%20IT%20services.",
   map: "https://www.google.com/maps/search/?api=1&query=13.1122733,77.6035414",
-  area: "Bengaluru (Bangalore)",
 };
 
 export const SOCIAL = {
