@@ -57,7 +57,7 @@ export default function Footer() {
               {CONTACT.address}
             </a>
           </p>
-          <p>Service area: {CONTACT.area}</p>
+         
           <SocialLinks />
         </div>
       </div>
